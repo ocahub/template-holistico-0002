@@ -18,6 +18,8 @@ html, body { margin: 0; }
 }
 .tpl-main { flex: 1; }
 .tpl a { color: inherit; }
+/* O link em destaque da pagina Links da bio: sem isto, a regra acima deixa o texto escuro sobre o fundo escuro. */
+.tpl .rh-links__item--highlight { color: var(--rh-color-accent-contrast); }
 .tpl img { display: block; max-width: 100%; }
 .tpl h1, .tpl h2, .tpl h3 { font-family: var(--t-display); font-weight: var(--t-dw); color: var(--t-primary); margin: 0; }
 .tpl p { margin: 0; }
